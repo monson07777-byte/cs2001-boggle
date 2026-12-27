@@ -1,0 +1,31 @@
+PASS  TC-01  Start SOLO, Medium round -> Active, 180 s
+PASS  TC-02  Start Easy, Medium, Hard -> [300, 180, 90] s
+PASS  TC-03  Submit valid word CAT -> cat by Player 1, 1 point
+PASS  TC-04  Select a non-adjacent cube -> Cubes must be adjacent.
+PASS  TC-05  Re-click the last cube -> Preview is c
+PASS  TC-06  Submit a non-dictionary word -> Rejected STA: not in dictionary
+PASS  TC-07  Submit 3-letter word on Hard -> Rejected CAT: min length is 4
+PASS  TC-08  Form QUIT with the Qu cube -> quit accepted with 3 cubes
+PASS  TC-09  Submit the same word twice -> Rejected CAT: already found
+PASS  TC-10  Two players, one shared word and one unique -> Player 1: 0, Player 2: 1
+PASS  TC-11  Both ScoringMode subclasses through the superclass -> Solo 3, competitive 0
+PASS  TC-12  WordValidator implementations through the interface -> min length is 3; cube reused in word
+PASS  TC-13  Select and submit while paused -> No path, no submission
+PASS  TC-14  Finish round after finding CAT -> Missed: [cats, quit, rod]
+PASS  TC-15  Save and load a 4-player Hard game -> Mode, difficulty, turn, time, path and score restored
+PASS  TC-16  Load malformed files -> 6 files rejected, state unchanged
+PASS  TC-17  Load a missing file -> File not found: none.txt
+PASS  TC-18  Save into a folder that does not exist -> IOException, still marked unsaved
+PASS  TC-30  NotAlreadyFoundValidator through WordValidator -> cat: already found; cats: valid
+PASS  TC-19  Click C, A, T and press Submit -> Accepted: CAT (Player 1)
+PASS  TC-20  Backspace and Esc actions -> c, then empty
+PASS  TC-21  Press Pause -> 16 cubes masked, Resume shown
+PASS  TC-22  New Game with unsaved changes, choose Cancel -> Asked once, game kept and running
+PASS  TC-23  New Game with unsaved changes, choose Discard -> New round, no old words
+PASS  TC-24  Close window: Cancel, then Save -> Open after Cancel; saved and closed after Save
+PASS  TC-25  Save over a file and answer No -> File still contains old text
+PASS  TC-26  Load a malformed file -> Load failed: Malformed line: nonsense
+PASS  TC-27  Replay with nothing selected -> No exception
+PASS  TC-28  Selected replay word after a screen refresh -> Still selected
+PASS  TC-29  Change Mode box during a round -> Words and mode kept
+30 passed, 0 failed

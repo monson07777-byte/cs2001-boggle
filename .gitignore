@@ -1,0 +1,7 @@
+out/
+shots/
+*.class
+*.tmp
+test-results.tsv
+.idea/
+*.iml
